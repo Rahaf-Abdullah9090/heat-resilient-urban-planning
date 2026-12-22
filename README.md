@@ -4,6 +4,14 @@
 
 An AI-based framework for heat-resilient planning of public open spaces, comparing two contrasting Saudi cities: Riyadh, an inland desert city, and Jeddah, a humid coastal city.
 
+## Maps
+
+![Land surface temperature classification, Riyadh](images/riyadh-lst-map.jpg)
+*Land surface temperature classification — Riyadh (Landsat 9, Aug 2024)*
+
+![Land surface temperature classification, Jeddah](images/jeddah-lst-map.jpg)
+*Land surface temperature classification — Jeddah (Landsat 9, Jul 2024)*
+
 ## Approach
 - Satellite-based Land Surface Temperature (LST), vegetation (NDVI), and built-up (NDBI) indices from Landsat 8/9 imagery
 - Multi-temporal analysis in Google Earth Engine (2013–2024) to establish warming trends and model stability
